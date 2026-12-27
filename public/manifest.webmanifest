@@ -1,0 +1,18 @@
+{
+  "name": "Penyusun Jadwal Ngaja",
+  "short_name": "Jadwal Ngaja",
+  "description": "Penyusun Jadwal Ngaja — Jadwal mengajar guru SD anti-bentrok 100% client-side, offline-ready, cetak A4/F4 & ekspor Excel. Create by Yoyi Febra.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e7f0fb",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
